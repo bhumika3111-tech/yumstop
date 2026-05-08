@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YumStop - Menu</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <a href="index.html" class="logo">YumStop</a>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="about.html">About</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="reservation.html">Reservation</a>
+    <a href="reviews.html">Reviews</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+<div class="menu-container">
+    <h1>🍽 YumStop Mega Menu</h1>
+
+    <!-- CSS-only tabs: radios before labels and panels -->
+    <div class="tabs-wrapper">
+      <input class="tab-radios" type="radio" name="menu-tab" id="tab-starters" checked>
+      <input class="tab-radios" type="radio" name="menu-tab" id="tab-main">
+
+      <div class="tab-labels">
+        <label class="tab-label" for="tab-starters">🥗 Starters</label>
+        <label class="tab-label" for="tab-main">🍛 Main Course</label>
+      </div>
+
+      <div class="tab-panels">
+        <!-- STARTERS -->
+        <div class="tab-panel" id="panel-starters">
+          <details>
+            <summary><span>Spring Rolls</span><span class="arrow-icon">▼</span></summary>
+            <div class="sub-items">
+              <p><span>Veg Roll</span><span>₹180</span></p>
+              <p><span>Cheese Roll</span><span>₹200</span></p>
+              <p><span>Paneer Roll</span><span>₹220</span></p>
+              <p><span>Mexican Roll</span><span>₹240</span></p>
+              <p><span>Chinese Roll</span><span>₹230</span></p>
+            </div>
+          </details>
+          <details>
+            <summary><span>Paneer Starters</span><span class="arrow-icon">▼</span></summary>
+            <div class="sub-items">
+              <p><span>Paneer Tikka</span><span>₹250</span></p>
+              <p><span>Malai Tikka</span><span>₹270</span></p>
+              <p><span>Achari Tikka</span><span>₹280</span></p>
+              <p><span>Paneer 65</span><span>₹260</span></p>
+            </div>
+          </details>
+          <details>
+            <summary><span>Fries &amp; Snacks</span><span class="arrow-icon">▼</span></summary>
+            <div class="sub-items">
+              <p><span>Peri Peri Fries</span><span>₹140</span></p>
+              <p><span>Masala Fries</span><span>₹150</span></p>
+              <p><span>Loaded Fries</span><span>₹180</span></p>
+              <p><span>Nachos</span><span>₹200</span></p>
+            </div>
+          </details>
+          <details>
+            <summary><span>Chinese</span><span class="arrow-icon">▼</span></summary>
+            <div class="sub-items">
+              <p><span>Manchurian Dry</span><span>₹200</span></p>
+              <p><span>Manchurian Gravy</span><span>₹220</span></p>
+              <p><span>Chilli Paneer</span><span>₹240</span></p>
+              <p><span>Noodles</span><span>₹210</span></p>
+            </div>
+          </details>
+          <details>
+            <summary><span>Soups</span><span class="arrow-icon">▼</span></summary>
+            <div class="sub-items">
+              <p><span>Tomato</span><span>₹150</span></p>
+              <p><span>Sweet Corn</span><span>₹160</span></p>
+              <p><span>Hot &amp; Sour</span><span>₹170</span></p>
+              <p><span>Manchow</span><span>₹180</span></p>
+            </div>
+          </details>
+          <details>
+            <summary><span>Sandwiches</span><span class="arrow-icon">▼</span></summary>
+            <div class="sub-items">
+              <p><span>Veg</span><span>₹120</span></p>
+              <p><span>Grilled</span><span>₹150</span></p>
+              <p><span>Cheese</span><span>₹170</span></p>
+              <p><span>Club Sandwich</span><span>₹200</span></p>
+            </div>
+          </details>
+          <details>
+            <summary><span>Burgers</span><span class="arrow-icon">▼</span></summary>
+            <div class="sub-items">
+              <p><span>Veg Burger</span><span>₹150</span></p>
+              <p><span>Cheese Burger</span><span>₹180</span></p>
+              <p><span>Double Patty</span><span>₹220</span></p>
+            </div>
+          </details>
+        </div>
+
+        <!-- MAIN COURSE -->
+        <div class="tab-panel" id="panel-main">
+          <details>
+            <summary><span>Paneer Specials</span><span class="arrow-icon">▼</span></summary>
+            <div class="sub-items">
+              <p><span>Paneer Butter Masala</span><span>₹280</span></p>
+              <p><span>Shahi Paneer</span><span>₹300</span></p>
+              <p><span>Kadai Paneer</span><span>₹290</span></p>
+              <p><span>Palak Paneer</span><span>₹270</span></p>
+              <p><span>Paneer Lababdar</span><span>₹310</span></p>
+            </div>
+          </details>
+          <details>
+            <summary><span>Rice &amp; Biryani</span><span class="arrow-icon">▼</span></summary>
+            <div class="sub-items">
+              <p><span>Jeera Rice</span><span>₹150</span></p>
+              <p><span>Veg Pulao</span><span>₹180</span></p>
+              <p><span>Biryani</span><span>₹250</span></p>
+              <p><span>Fried Rice</span><span>₹220</span></p>
+              <p><span>Schezwan Rice</span><span>₹230</span></p>
+            </div>
+          </details>
+          <details>
+            <summary><span>Breads</span><span class="arrow-icon">▼</span></summary>
+            <div class="sub-items">
+              <p><span>Butter Naan</span><span>₹40</span></p>
+              <p><span>Garlic Naan</span><span>₹60</span></p>
+              <p><span>Tandoori Roti</span><span>₹25</span></p>
+              <p><span>Lachha Paratha</span><span>₹50</span></p>
+              <p><span>Stuffed Naan</span><span>₹80</span></p>
+            </div>
+          </details>
+          <details>
+            <summary><span>Dal Section</span><span class="arrow-icon">▼</span></summary>
+            <div class="sub-items">
+              <p><span>Dal Makhani</span><span>₹220</span></p>
+              <p><span>Dal Tadka</span><span>₹200</span></p>
+              <p><span>Dal Fry</span><span>₹180</span></p>
+              <p><span>Yellow Dal</span><span>₹170</span></p>
+            </div>
+          </details>
+          <details>
+            <summary><span>Veg Curries</span><span class="arrow-icon">▼</span></summary>
+            <div class="sub-items">
+              <p><span>Mix Veg</span><span>₹200</span></p>
+              <p><span>Aloo Gobi</span><span>₹180</span></p>
+              <p><span>Malai Kofta</span><span>₹260</span></p>
+              <p><span>Chana Masala</span><span>₹190</span></p>
+              <p><span>Baingan Bharta</span><span>₹210</span></p>
+            </div>
+          </details>
+          <details>
+            <summary><span>South Indian</span><span class="arrow-icon">▼</span></summary>
+            <div class="sub-items">
+              <p><span>Masala Dosa</span><span>₹120</span></p>
+              <p><span>Plain Dosa</span><span>₹100</span></p>
+              <p><span>Idli</span><span>₹80</span></p>
+              <p><span>Vada</span><span>₹90</span></p>
+            </div>
+          </details>
+          <details>
+            <summary><span>Italian</span><span class="arrow-icon">▼</span></summary>
+            <div class="sub-items">
+              <p><span>White Sauce Pasta</span><span>₹250</span></p>
+              <p><span>Red Sauce Pasta</span><span>₹240</span></p>
+              <p><span>Lasagna</span><span>₹300</span></p>
+              <p><span>Risotto</span><span>₹320</span></p>
+            </div>
+          </details>
+        </div>
+      </div><!-- /tab-panels -->
+    </div><!-- /tabs-wrapper -->
+  </div>
+<script src="script.js"></script>
+</body>
+</html>
